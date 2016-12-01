@@ -38,11 +38,9 @@ Your task will be to create a small iOS Application that should open links in a 
 
 As you can see there are three types of **navigationEntries**:
 
-- **section**: repesented in JSON as```"type": "section" ```
-- **node**: repesented in JSON as ```"type": "node" ```
-- **link**: repesented in JSON as ```"type": "link" ```
-
-<img src="https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/TabelViewCells.png" width="300" />
+- **section**: represented in JSON as```"type": "section" ```
+- **node**: represented in JSON as ```"type": "node" ```
+- **link**: represented in JSON as ```"type": "link" ```
 
 [[https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/TabelViewCells.png]]
 
@@ -74,12 +72,12 @@ Please have a look at the following gif for a better understand of the functiona
 
  Or download the [myToys App](https://itunes.apple.com/de/app/mytoys-kindermode-und-spielzeug/id1133168701?mt=8) from the German App store.
 
-Interaction should look like the current iOS Version of the MyToys App available on the German App Store
+Interaction should look like the current iOS Version of the myToys App available on the German App Store
 
 
 ### Hint:
 - Feel free to use a framework for Networking and JSON operation, if so please use cocoapods to include the dependency in your project.
-- You do not need to style the app in the colors of MyToys. Focus on the interaction and functionality.
+- You do not need to style the app like the myToys CI. Focus on the interaction and functionality.
 
 ## Requirements
 
