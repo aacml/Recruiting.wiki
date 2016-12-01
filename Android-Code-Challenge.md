@@ -93,15 +93,14 @@ functionality:
 Or download the [myToys App](https://itunes.apple.com/de/app/mytoys-kindermode-und-spielzeug/id1133168701?mt=8)
 from the Google Play Store.
 
-Interaction should look like the current version of the MyToys application
+Interaction should look like the current version of the myToys application
 available in the Play Store.
 
 ## Hint:
 
-- Feel free to use any frameworks for networking and json processing.
+- Feel free to use any frameworks for networking and JSON processing.
 
-- You do not need to style the app in the colors of MyToys. Focus on the
-  interaction and functionality.
+- You do not need to style your app like the myToys design. Focus on the interaction and functionality.
   
 - Consider adding the animation (see the existing application) if you have the
   time.
