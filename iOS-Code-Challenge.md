@@ -77,7 +77,7 @@ Interaction should look like the current iOS Version of the myToys App available
 
 ### Hint:
 - Feel free to use a framework for Networking and JSON operation, if so please use cocoapods to include the dependency in your project.
-- You do not need to style the app like the myToys CI. Focus on the interaction and functionality.
+- You do not need to style your app like the myToys design. Focus on the interaction and functionality.
 
 ## Requirements
 
