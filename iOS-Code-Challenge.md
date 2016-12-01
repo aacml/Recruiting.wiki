@@ -1,5 +1,3 @@
-# iOS Technical Test
-
 We have created a small technical test for you to showcase how you work.
 Your task will be to create a small iOS Application that should open links in a UIWebview and use a hierarchy navigation that opens if you touch on a menu button.
 
