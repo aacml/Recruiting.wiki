@@ -48,9 +48,9 @@ view and use a hierarchy navigation that opens if you touch on a menu button.
 
 As you can see there are three types of **navigationEntries**:
 
-- **section**: repesented in JSON as```"type": "section" ```
-- **node**: repesented in JSON as ```"type": "node" ```
-- **link**: repesented in JSON as ```"type": "link" ```
+- **section**: represented in JSON as```"type": "section" ```
+- **node**: represented in JSON as ```"type": "node" ```
+- **link**: represented in JSON as ```"type": "link" ```
 
 <img src="https://github.com/aacml/Recruiting/blob/master/assets/android/task1/TabelViewCells.png" width="600" />
 
@@ -58,7 +58,7 @@ Section and nodes can have children. Children is an array that can contain
 **section**, **node** and **link** entries.
 
 Sections do not have any select interaction, they are only used as visual
-seperator (and should not be clickable).
+separator (and should not be clickable).
 
 **link** has only an URL and a label, no children. All URLs are absolute.
 
@@ -119,7 +119,7 @@ available in the Play Store.
 We understand that you’ve probably got a full-time job and a personal life.
 Finishing the above test should definitely be doable in a couple of hours.
 
-If you have any questions, email us and we can add it to this readme.
+If you have any questions, email us and we can add it to this task.
 
 Good luck!
 
