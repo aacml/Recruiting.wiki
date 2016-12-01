@@ -1,5 +1,3 @@
-# myToys Technical Test
-
 We have created a small technical test for you to showcase how you work.
 
 Your task will be to create a small application that should open links in a web
