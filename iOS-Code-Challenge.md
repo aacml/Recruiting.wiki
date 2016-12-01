@@ -42,12 +42,13 @@ As you can see there are three types of **navigationEntries**:
 - **node**: repesented in JSON as ```"type": "node" ```
 - **link**: repesented in JSON as ```"type": "link" ```
 
+<img src="https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/TabelViewCells.png" width="300" />
 
 [[https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/TabelViewCells.png]]
 
 Section and nodes can have children. Children is an array that can contain **section**, **node** and **link** entries.
 
-Sections do not have any select interaction, they are only used as visual seperator (and should not be clickable).
+Sections do not have any select interaction, they are only used as visual separator (and should not be clickable).
 
 **link** has only an URL and a label, no children. All URLs are absolute.
 
