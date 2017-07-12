@@ -3,7 +3,7 @@ App retention is a crucial KPI. The average app loses 77% of its daily active us
 
 ## Challenge
 An example retail company has decided to implement a Mobile CRM SDK (e.g. Appboy, Leanplum, Accengage, Urban Airship) in order to
-- welcome new users
+- welcome new users (after first app open)
 - promote sales campaigns (e.g. 20% price reduction on all products)
 - retain inactive users
 - remind users when they did not complete a checkout
