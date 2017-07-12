@@ -1,1 +1,28 @@
-...
+App retention is a crucial KPI. The average app loses 77% of its DAUs within the first 3 days after the install. Push notifications and in-app-messages are some tactics to tactics that have been proven to positively impact retention.
+
+
+An example retail company has decided to implement a CRM SDK in order to
+- welcome new users
+- promote sales campaigns
+- retain lapsed users
+- remind users when they did not complete a checkout
+- Inform users about features
+
+via push messages. The marketing team would like to link to a specific content in the app via push notifications (deep linking). The
+
+
+Tasks:
+1. Develop a QA strategy how would you test the push implementation for Android and iOS. 
+2. Pick one case you want to test and document it the way you would do during the project. An example case would be testing the implementation of deep links, permission handling, etc. 
+
+
+Hint:
+1. Consider device and OS specs
+2. Think about automatization, if necessary
+ 
+ 
+Limitations
+* The app does not have a push notification inbox, where users can see all the incoming messages
+* The company only wants to test a push feature first (no in-app-messages)
+* The customers of the company are in the same time zone
+ 
