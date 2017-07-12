@@ -12,7 +12,7 @@ An example retail company has decided to implement a CRM SDK (Appboy, Leanplum, 
 via push messages. The marketing team would like to link to a specific content in the app via push notifications (deep linking). 
 
 1. Develop a QA strategy how would you test the push implementation for Android and iOS. 
-2. Pick one case you want to test and document it the way you would do during the project. An example case would be testing the implementation of deep links, permission handling, etc. 
+2. Pick one case you want to test and document it the way you would do it during the project. An example case would be testing the implementation of deep links, permission handling, etc. 
 
 
 ## Hint
