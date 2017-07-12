@@ -25,4 +25,11 @@ via push messages. The marketing team would like to link to a specific content i
 * The app does not have a push notification inbox, where users can see all the incoming messages
 * The company only wants to test a push feature first (no in-app-messages)
 * The customers of the company are in the same time zone
+
+## Additional Information
+We understand that you’ve probably got a full-time job and a personal life. Finishing the above test should definitely be doable in a couple of hours.
+
+If you have any questions, email us and we can add it to this task.
+
+Good luck!
  
