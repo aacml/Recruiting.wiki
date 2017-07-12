@@ -7,7 +7,7 @@ An example retail company has decided to implement a CRM SDK (Appboy, Leanplum, 
 - promote sales campaigns
 - retain lapsed users
 - remind users when they did not complete a checkout
-- Inform users about features
+- inform users about features
 
 via push messages. The marketing team would like to link to a specific content in the app via push notifications (deep linking). 
 
