@@ -1,14 +1,14 @@
-App retention is a crucial KPI. The average app loses 77% of its DAUs within the first 3 days after the install. Push notifications and in-app-messages are some tactics to tactics that have been proven to positively impact retention.
+App retention is a crucial KPI. The average app loses 77% of its DAUs within the first 3 days after the install. Push notifications and in-app-messages are some tactics that have been proven to positively impact retention.
 
 
-An example retail company has decided to implement a CRM SDK in order to
+An example retail company has decided to implement a CRM SDK (Appboy, Leanplum, Accengage, Urban Airship, e.g.) in order to
 - welcome new users
 - promote sales campaigns
 - retain lapsed users
 - remind users when they did not complete a checkout
 - Inform users about features
 
-via push messages. The marketing team would like to link to a specific content in the app via push notifications (deep linking). The
+via push messages. The marketing team would like to link to a specific content in the app via push notifications (deep linking). 
 
 
 Tasks:
