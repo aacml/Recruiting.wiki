@@ -90,12 +90,6 @@ functionality:
 
 <img src="https://github.com/aacml/Recruiting/blob/master/assets/android/task1/myToysNavigation.gif" width="300" />
 
-Or download the [myToys App](https://itunes.apple.com/de/app/mytoys-kindermode-und-spielzeug/id1133168701?mt=8)
-from the Google Play Store.
-
-Interaction should look like the current version of the myToys application
-available in the Play Store.
-
 ## Hint:
 
 - Feel free to use any frameworks for networking and JSON processing.
@@ -107,7 +101,6 @@ available in the Play Store.
 
 ## Requirements:
 
-- Minimum supported OS must be KitKat
 - Consider test coverage: unit test and/or UI tests
 - Write a paragraph or two on how you approached the work and what you
   considered during development
