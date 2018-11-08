@@ -145,6 +145,13 @@ Your task will be to create a dockerized microservice that queries, filters and 
                   }
                 ]
                 ```
+        * Accepts the optional **GET-Parameter** `sort`.
+            * Implement it as specified [here](https://specs.openstack.org/openstack/api-wg/guidelines/pagination_filter_sort.html#sorting).
+            * In our case the keys are `label` and `url`.
+            * Examples:
+                * `curl http://localhost/links?sort=url`
+                * `curl http://localhost/links?sort=label:asc,url`
+                * `curl http://localhost/links?sort=url:desc`
 
 ### Requirements
 * Implement the microservices functionality using Java or Kotlin.
