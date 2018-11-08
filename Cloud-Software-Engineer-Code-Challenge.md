@@ -1,8 +1,10 @@
 We have created a small technical test for you to showcase how you work.
 
-Your task will be to create a dockerized microservice that queries, filters and transforms a given api. 
+Your task will be to create a dockerized microservice that queries, filters and transforms a given API.
 
 ## Challenge
+
+* Implement the following [use case](#use-case) regarding the [requirements](#requirements)
 
 ### Use Case
 * The API Endpoint to be processed by your microservice is
@@ -18,53 +20,80 @@ Your task will be to create a dockerized microservice that queries, filters and 
 	- The JSON structure of the response:
         ```json
         {
-            "navigationEntries": [{
-                "type": "section",
-                "label": "Sortiment",
+          "navigationEntries": [{
+            "type": "section",
+            "label": "Sortiment",
+            "children": [{
+              "type": "node",
+              "label": "Alter",
+              "children": [{
+                "type": "node",
+                "label": "Baby & Kleinkind",
                 "children": [{
-                    "type": "node",
-                    "label": "Alter",
-                    "children": [{
-                        "type": "node",
-                        "label": "Baby & Kleinkind",
-                        "children": [{
-                            "type": "link",
-                            "label": "0-6 Monate",
-                            "url": "http:\/\/www.mytoys.de\/0-6-months\/"
-                        }, {
-                            "type": "link",
-                            "label": "7-12 Monate",
-                            "url": "http:\/\/www.mytoys.de\/7-12-months\/"
-                        }]
-                    }]
+                    "type": "link",
+                    "label": "0-6 Monate",
+                    "url": "http:\/\/www.mytoys.de\/0-6-months\/"
+                }, {
+                    "type": "link",
+                    "label": "7-12 Monate",
+                    "url": "http:\/\/www.mytoys.de\/7-12-months\/"
+                }, {
+                    "type": "link",
+                    "label": "13-24 Monate",
+                    "url": "http:\/\/www.mytoys.de\/13-24-months\/"
                 }]
+              }, {
+                "type": "node",
+                "label": "Kindergarten",
+                "children": [{
+                  "type": "link",
+                  "label": "2-3 Jahre",
+                  "url": "http:\/\/www.mytoys.de\/24-47-months\/"
+                }, {
+                  "type": "link",
+                  "label": "4-5 Jahre",
+                  "url": "http:\/\/www.mytoys.de\/48-71-months\/"
+                }]
+              }]
             }]
+          }]
         }
         ```
+
 * Your microservice has to provide the following **http endpoint**:
     * **/links**
         * That provides a JSON of the following structure:
             ```json
-            {
-              "links": [
-                {
-                  "label": "Sortiment - Alter - Baby & Kleinkind - 0-6 Monate",
-                  "url": "http:\/\/www.mytoys.de\/0-6-months\/"
-                },
-                {
-                  "label": "Sortiment - Alter - Baby & Kleinkind - 7-12 Monate",
-                  "url": "http:\/\/www.mytoys.de\/7-12-months\/"
-                }
-              ]
-            }
+            [
+              {
+                "label": "Sortiment - Alter - Baby & Kleinkind - 0-6 Monate",
+                "url": "http:\/\/www.mytoys.de\/0-6-months\/"
+              },
+              {
+                "label": "Sortiment - Alter - Baby & Kleinkind - 7-12 Monate",
+                "url": "http:\/\/www.mytoys.de\/7-12-months\/"
+              },
+              {
+                "label": "Sortiment - Alter - Baby & Kleinkind - 13-24 Monate",
+                "url": "http:\/\/www.mytoys.de\/13-24-months\/"
+              },
+              {
+                "label": "Sortiment - Alter - Kindergarten - 2-3 Jahre",
+                "url": "http:\/\/www.mytoys.de\/24-47-months\/"
+              },
+              {
+                "label": "Sortiment - Alter - Kindergarten - 4-5 Jahre",
+                "url": "http:\/\/www.mytoys.de\/48-71-months\/"
+              }
+            ]
             ```
         * That can be invoked via
             ```bash
             curl http://localhost/links
             ```
-            Feel free to use any port or basepath, but [document](#documentation) it's configuration or usage.
+            You can use any port or basepath, but document it's configuration or usage.
         * Accepts the optional **GET-Parameter** `parent`.
-            
+
             Examples:
             * Request:
                 ```bash
@@ -72,18 +101,28 @@ Your task will be to create a dockerized microservice that queries, filters and 
                 ```
             * Response:
                 ```json
-                {
-                  "links": [
-                    {
-                      "label": "Baby & Kleinkind - 0-6 Monate",
-                      "url": "http:\/\/www.mytoys.de\/0-6-months\/"
-                    },
-                    {
-                      "label": "Baby & Kleinkind - 7-12 Monate",
-                      "url": "http:\/\/www.mytoys.de\/7-12-months\/"
-                    }
-                  ]
-                }
+                [
+                  {
+                    "label": "Baby & Kleinkind - 0-6 Monate",
+                    "url": "http:\/\/www.mytoys.de\/0-6-months\/"
+                  },
+                  {
+                    "label": "Baby & Kleinkind - 7-12 Monate",
+                    "url": "http:\/\/www.mytoys.de\/7-12-months\/"
+                  },
+                  {
+                    "label": "Baby & Kleinkind - 13-24 Monate",
+                    "url": "http:\/\/www.mytoys.de\/13-24-months\/"
+                  },
+                  {
+                    "label": "Kindergarten - 2-3 Jahre",
+                    "url": "http:\/\/www.mytoys.de\/24-47-months\/"
+                  },
+                  {
+                    "label": "Kindergarten - 4-5 Jahre",
+                    "url": "http:\/\/www.mytoys.de\/48-71-months\/"
+                  }
+                ]
                 ```
             * Request:
                 ```bash
@@ -91,60 +130,43 @@ Your task will be to create a dockerized microservice that queries, filters and 
                 ```
             * Response:
                 ```json
-                {
-                  "links": [
-                    {
-                      "label": "0-6 Monate",
-                      "url": "http:\/\/www.mytoys.de\/0-6-months\/"
-                    },
-                    {
-                      "label": "7-12 Monate",
-                      "url": "http:\/\/www.mytoys.de\/7-12-months\/"
-                    }
-                  ]
-                }
+                [
+                  {
+                    "label": "0-6 Monate",
+                    "url": "http:\/\/www.mytoys.de\/0-6-months\/"
+                  },
+                  {
+                    "label": "7-12 Monate",
+                    "url": "http:\/\/www.mytoys.de\/7-12-months\/"
+                  },
+                  {
+                    "label": "13-24 Monate",
+                    "url": "http:\/\/www.mytoys.de\/13-24-months\/"
+                  }
+                ]
                 ```
-            * Request:
-                ```bash
-                curl http://localhost/links?parent=0-6%20Monate
-                ```
-            * Response:
-                ```json
-                {
-                  "links": [
-                    {
-                      "label": "0-6 Monate",
-                      "url": "http:\/\/www.mytoys.de\/0-6-months\/"
-                    }
-                  ]
-                }
-                ```
-                
-### Technical requirements
-* Implement the microservices functionality using java or kotlin.
+
+### Requirements
+* Implement the microservices functionality using Java or Kotlin.
 * Provide a Dockerfile which encapsulates this microservice.
 * Assume that our testing environment meets the following dependencies:
     * It is a UNIX system. In our case it will be a linux virtual machine.
     * It provides [docker](https://www.docker.com/).
     * It provides bash.
-    * Hint: There is **no java runtime or sdk installed**. Make sure to build and run your project inside docker containers.
-    * Hint: There is git installed so if you provide your solution on github we can simply clone it to the test environment.
-    Also we want to encourage you to share your solution to us via GitHub.
-    * Hint: Feel free to implement bash-scripts for building, running and test the microservice.
+    * There is **no Java runtime or SDK installed**. Make sure to build and run your project inside docker containers.
 * Think about HTTP-response-headers and -codes (e.g. there is no item whose label matches `parent`).
 * Consider test coverage: unit test and/or integration test
-    
-### Documentation
-* Provide a documentation how to build and make it run on a host such as our test environment.
-    * As mentioned above in [Technical Requirements](#technical-requirements) we encourage you to
-    use GitHub. So feel free to document using (Markdown)[https://github.github.com/gfm/] for this.
-* Feel free to specify your microservice's endpoint and datastructure(s) using [OpenApi/Swagger](https://www.openapis.org/).
+* Write a paragraph or two on how you approached the work and what you considered during development.
+* Provide a README.md in which you describe how to make it run.
+* If you have time to kill specify your microservice's endpoint and datastructure(s) using [OpenApi/Swagger](https://www.openapis.org/).
     * This is not necessarily required, but if you are experienced with this technique, don't hide it.
-
-### Additional Hints
-* Feel free to use any frameworks for networking and JSON processing.
 * We like git. So feel free to send us the link to your git repository on
   github, bitbucket, etc or send us the project as zipped archive.
-* If you have any questions, email us and we can add it to this task.
+
+### Hints
+* Feel free to use open-source-frameworks and -libraries.
+
+## Additional Information
+If you have any questions, email us and we can add it to this task.
 
 **Good Luck!**
