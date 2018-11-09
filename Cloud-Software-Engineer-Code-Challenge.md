@@ -4,7 +4,7 @@ Your task will be to create a dockerized microservice that queries, filters and 
 
 ## Challenge
 
-* Implement the following [use case](#use-case) regarding the [requirements](#requirements)
+* Implement the following [use case](#use-case) considering the [requirements](#requirements).
 
 ### Use Case
 * The API Endpoint to be processed by your microservice is
@@ -171,9 +171,8 @@ Your task will be to create a dockerized microservice that queries, filters and 
   github, bitbucket, etc or send us the project as zipped archive.
 
 ### Hints
-* Feel free to use open-source-frameworks and -libraries.
+Feel free to use open-source-frameworks and -libraries.
 
-## Additional Information
 If you have any questions, email us and we can add it to this task.
 
 **Good Luck!**
