@@ -171,8 +171,7 @@ Your task will be to create a dockerized microservice that queries, filters and 
   github, bitbucket, etc or send us the project as zipped archive.
 
 ### Hints
-Feel free to use open-source-frameworks and -libraries.
-
-If you have any questions, email us and we can add it to this task.
+* Feel free to use open-source-frameworks and -libraries.
+* If you have any questions, email us and we can add it to this task.
 
 **Good Luck!**
