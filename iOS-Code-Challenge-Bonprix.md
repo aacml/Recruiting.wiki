@@ -1,11 +1,12 @@
 We have created a small technical test for you to showcase how you work.
-Your task will be to create a small iOS Application that should open links in a UIWebview and use a hierarchy navigation that opens if you touch on a category node.
+Your task will be to create a small iOS Application that should open links in a WebView and use a hierarchy navigation that opens if you touch on a category node.
 
 ## Challenges
-
-- Implement a SingleViewApplication with a UIWebview. On Startup the app should load https://www.bonprix.de.
+- Setup a new SingleViewApplication
 - Implement a TabBarController with a Tab for the "Shop" and a Tab for the "Assortment"
-- Touching on a tab should display it in a NavigationController 
+- Each Tab should contain a NavigationController 
+- The "Shop" Tab should contain a WebView and load https://www.bonprix.de on Startup.
+- The "Assortment" Tab should contain a ViewController for displaying the Assortment entries.
 - The Assortment entries must be fetched via an API Rest Call
 	- The API Endpoint for the navigation entries is ```https://codingchallenge.mobilelab.io/bonprix/api/navigation ``` and requires the following API-Key ```xxx``` as ```x-api-key``` request header field.
 	- You can preview the response in the terminal if you use curl with the header option to set the x-api-key ``` curl -H 'x-api-key:xxx'  https://codingchallenge.mobilelab.io/bonprix/api/navigation ```
@@ -59,15 +60,15 @@ Your task will be to create a small iOS Application that should open links in a 
 ## Interaction
 
 - Node Interaction:
-If you touch inside a node a new TableViewController must be pushed on the navigationController. The entries of the cells are the children of the selected node. The title of the current view is the label of the selected node. Moreover a back button will be displayed.
+If you touch inside a node a new ViewController must be pushed on the NavigationController. The entries of the cells are the children of the selected node. The title of the current ViewController is the label of the selected node. Moreover a back button will be displayed.
 
 - Back button Interaction: 
 
-  If the user presses the back button the current TableViewController needs to be popped.
+  If the user presses the back button the current ViewController needs to be popped.
 
 - Link Interaction:
 
-  If you touch on a link the WebView should load with the url of the selected link.
+  If you touch on a link a new ViewController must be pushed and the url of the selected link should be loaded inside of a WebView.
 
 - Teaser Images:
 
@@ -83,7 +84,7 @@ Interaction should look like the current iOS Version of the bonprix App availabl
 
 
 ### Hint:
-- Feel free to use a framework for Networking and JSON operation, if so please use cocoapods to include the dependency in your project.
+- Feel free to use a framework for Networking operations, if so please use cocoapods to include the dependency in your project.
 - You do not need to style your app like the bonprix design. Focus on the interaction and functionality.
 
 ## Requirements
