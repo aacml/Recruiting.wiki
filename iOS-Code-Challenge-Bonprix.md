@@ -75,7 +75,7 @@ Please have a look at the following gif for a better understand of the functiona
 
  Or download the [bonprix App](https://itunes.apple.com/de/app/bonprix/id1090412741?mt=8) from the German App store.
 
-Interaction should look like the current iOS Version of the myToys App available on the German App Store
+Interaction should look like the current iOS Version of the bonprix App available on the German App Store
 
 
 ### Hint:
