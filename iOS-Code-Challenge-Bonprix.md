@@ -60,15 +60,17 @@ Your task will be to create a small iOS Application that should open links in a 
 - Node Interaction:
 If you touch inside a node a new TableViewController must be pushed on the navigationController. The entries of the cells are the children of the selected node. The title of the current view is the label of the selected node. Moreover a back button will be displayed.
 
-- Back button Interaction: If the user presses the back button the current TableViewController needs to be popped.
+- Back button Interaction: 
+
+  If the user presses the back button the current TableViewController needs to be popped.
 
 - Link Interaction:
 
-If you touch on a link the WebView should load with the url of the selected link.
+  If you touch on a link the WebView should load with the url of the selected link.
 
 - Teaser Images:
 
-The top nodes may have an image set. This image shall be displayed as Teaser image for the nodes and children.
+  The top nodes may have an image set. This image shall be displayed as Teaser image for the nodes and children.
 
 
 Please have a look at the following gif for a better understand of the functionality:
