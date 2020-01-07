@@ -5,6 +5,7 @@ Your task will be to create a small iOS Application that should open links in a 
 
 - Implement a SingleViewApplication with a UIWebview. On Startup the app should load https://www.bonprix.de.
 - Implement a TabBarController with a Tab for the "Shop" and a Tab for the "Assortment"
+- Touching on a tab should display it in a NavigationController 
 - The Assortment entries must be fetched via an API Rest Call
 	- The API Endpoint for the navigation entries is ```https://codingchallenge.mobilelab.io/bonprix/api/navigation ``` and requires the following API-Key ```xxx``` as ```x-api-key``` request header field.
 	- You can preview the response in the terminal if you use curl with the header option to set the x-api-key ``` curl -H 'x-api-key:xxx'  https://codingchallenge.mobilelab.io/bonprix/api/navigation ```
