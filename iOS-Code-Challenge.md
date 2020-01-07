@@ -1,11 +1,11 @@
 We have created a small technical test for you to showcase how you work.
-Your task will be to create a small iOS Application that should open links in a UIWebview and use a hierarchy navigation that opens if you touch on a menu button.
+Your task will be to create a small iOS Application that should open links in a WebView and use a hierarchy navigation that opens if you touch on a menu button.
 
 ## Challenges
 
-- Implement a SingleViewApplication with a UIWebview. On Startup the app should load https://www.mytoys.de.
+- Implement a SingleViewApplication with a WebView. On Startup the app should load https://www.mytoys.de.
 - Implement a NavigationBar with a left button "Menu" and a right button "Close"
-- Touching on the menu button should display the menu in a NavigationController holding TableViewController modally
+- Touching on the menu button should display the menu in a NavigationController holding ViewController modally
 - The menu entries must be fetched via an API Rest Call
 	- The API Endpoint for the navigation entries is ```https://mytoysiostestcase1.herokuapp.com/api/navigation ``` and requires the following API-Key ```hz7JPdKK069Ui1TRxxd1k8BQcocSVDkj219DVzzD``` as ```x-api-key``` request header field.
 	- You can preview the response in the terminal if you use curl with the header option to set the x-api-key ``` curl -H 'x-api-key:hz7JPdKK069Ui1TRxxd1k8BQcocSVDkj219DVzzD'  https://mytoysiostestcase1.herokuapp.com/api/navigation ```
@@ -55,9 +55,9 @@ Nodes and Links and buttons have actions that are described below:
 ## Interaction
 
 - Node Interaction:
-If you touch inside a node a new TableViewController must be pushed on the navigationController. The entries of the cells are the children of the selected node. The title of the current view is the label of the selected node. Moreover the left button changes to a back button.
+If you touch inside a node a new ViewController must be pushed on the navigationController. The entries of the cells are the children of the selected node. The title of the current view is the label of the selected node. Moreover the left button changes to a back button.
 
-	- Back button Interaction: If the user presses the back button the current TableViewController needs to be popped.
+	- Back button Interaction: If the user presses the back button the current ViewController needs to be popped.
 
 - Link Interaction:
 
@@ -76,7 +76,7 @@ Interaction should look like the current iOS Version of the myToys App available
 
 
 ### Hint:
-- Feel free to use a framework for Networking and JSON operation, if so please use cocoapods to include the dependency in your project.
+- Feel free to use a framework for Networking operations, if so please use cocoapods to include the dependency in your project.
 - You do not need to style your app like the myToys design. Focus on the interaction and functionality.
 
 ## Requirements
