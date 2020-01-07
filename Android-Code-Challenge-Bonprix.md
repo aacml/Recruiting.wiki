@@ -91,7 +91,7 @@ view and use a hierarchy navigation that opens if you touch on a menu button.
 Please have a look at the following gif for a better understand of the
 functionality:
 
-<img src="https://github.com/aacml/Recruiting/blob/master/assets/android/task1/bonprixNavigation.gif" width="300" />
+<img src="https://github.com/aacml/Recruiting/blob/master/assets/android/task2/bonprixNavigation.gif" width="300" />
 
 ## Hint:
 
