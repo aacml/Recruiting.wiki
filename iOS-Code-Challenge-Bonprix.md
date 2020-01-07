@@ -1,5 +1,5 @@
 We have created a small technical test for you to showcase how you work.
-Your task will be to create a small iOS Application that should open links in a UIWebview and use a hierarchy navigation that opens if you touch on a menu button.
+Your task will be to create a small iOS Application that should open links in a UIWebview and use a hierarchy navigation that opens if you touch on a category node.
 
 ## Challenges
 
@@ -58,16 +58,17 @@ Your task will be to create a small iOS Application that should open links in a 
 ## Interaction
 
 - Node Interaction:
-If you touch inside a node a new TableViewController must be pushed on the navigationController. The entries of the cells are the children of the selected node. The title of the current view is the label of the selected node. Moreover the left button changes to a back button.
+If you touch inside a node a new TableViewController must be pushed on the navigationController. The entries of the cells are the children of the selected node. The title of the current view is the label of the selected node. Moreover a back button will be displayed.
 
-	- Back button Interaction: If the user presses the back button the current TableViewController needs to be popped.
+- Back button Interaction: If the user presses the back button the current TableViewController needs to be popped.
 
 - Link Interaction:
 
-If you touch inside a link the modalViewController should disappear and the WebView should load with the url of the selected link.
+If you touch on a link the WebView should load with the url of the selected link.
 
 - Teaser Images:
-	The ModalViewController could be closed by touching inside the right close button.
+
+The top nodes may have an image set. This image shall be displayed as Teaser image for the nodes and children.
 
 
 Please have a look at the following gif for a better understand of the functionality:
@@ -93,11 +94,6 @@ Interaction should look like the current iOS Version of the bonprix App availabl
 - We like git so feel free to send us the link to your repository or send us the project as zipped archive
 
 ## Additional Information
-
-### Hierarchy Navigation:
-https://developer.apple.com/ios/human-interface-guidelines/interaction/navigation/
-
-
 We understand that you’ve probably got a full-time job and a personal life so doing the above test could be definitely finished in a couple of hours.
 
 If you have any questions, email us and we can add it to this readme.
