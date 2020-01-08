@@ -7,8 +7,8 @@ Your task will be to create a small iOS Application that should open links in a 
 - Implement a NavigationBar with a left button "Menu" and a right button "Close"
 - Touching on the menu button should display the menu in a NavigationController holding ViewController modally
 - The menu entries must be fetched via an API Rest Call
-	- The API Endpoint for the navigation entries is ```https://mytoysiostestcase1.herokuapp.com/api/navigation ``` and requires the following API-Key ```hz7JPdKK069Ui1TRxxd1k8BQcocSVDkj219DVzzD``` as ```x-api-key``` request header field.
-	- You can preview the response in the terminal if you use curl with the header option to set the x-api-key ``` curl -H 'x-api-key:hz7JPdKK069Ui1TRxxd1k8BQcocSVDkj219DVzzD'  https://mytoysiostestcase1.herokuapp.com/api/navigation ```
+	- The API Endpoint for the navigation entries is ```https://codechallenge-master.mobilelab.io/v1/mytoys/navigation ``` and requires the following API-Key ```fgAotIr79263nplErkMYU5MlXjL9wTei708S3Rxr``` as ```x-api-key``` request header field.
+	- You can preview the response in the terminal if you use curl with the header option to set the x-api-key ``` curl -H 'x-api-key:fgAotIr79263nplErkMYU5MlXjL9wTei708S3Rxr'  https://codechallenge-master.mobilelab.io/v1/mytoys/navigation ```
 	- The JSON structure of the response:
 ```json
 {
