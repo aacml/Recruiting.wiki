@@ -8,14 +8,14 @@ Your task will be to create a dockerized microservice that queries, filters and 
 
 ### Use Case
 * The API Endpoint to be processed by your microservice is
-  `https://mytoysiostestcase1.herokuapp.com/api/navigation` and
+  `https://codechallenge-master.mobilelab.io/v1/mytoys/navigation` and
   requires the API-Key
-  `hz7JPdKK069Ui1TRxxd1k8BQcocSVDkj219DVzzD` as `x-api-key` request
+  `fgAotIr79263nplErkMYU5MlXjL9wTei708S3Rxr` as `x-api-key` request
   header field.
     - You can preview the response in the terminal if you use curl with the
       header option to set the x-api-key
         ```bash
-        curl -H 'x-api-key:hz7JPdKK069Ui1TRxxd1k8BQcocSVDkj219DVzzD'  https://mytoysiostestcase1.herokuapp.com/api/navigation
+        curl -H 'x-api-key:fgAotIr79263nplErkMYU5MlXjL9wTei708S3Rxr' https://codechallenge-master.mobilelab.io/v1/mytoys/navigation
         ```
 	- The JSON structure of the response:
         ```json
