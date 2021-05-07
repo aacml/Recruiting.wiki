@@ -1,16 +1,11 @@
-We have created a small technical test for you to showcase how you work.
+We have created a small technical challenge for you to showcase how you work.
 
-Your task will be to create a small application that should open links in a web
-view and use a hierarchy navigation that opens if you touch on a menu button.
+Your task will be to create a small application that should open links in a web view and use a hierarchy navigation that opens if you touch on a menu button.
 
 ## Challenges
 
-- Implement a single activity with a web view. On startup load
-  https://www.bonprix.de into the web view.
-- Implement a navigation drawer with a standard "hamburger menu" button for
-  opening it.
-- Touching on the menu button should display the menu.
-- The menu entries must be fetched via an API Rest Call
+- Implement a app that displays the bonprix assortment
+- The assortment entries must be fetched via an API Rest Call
 	- The API Endpoint for the navigation entries is
 	  ```https://codechallenge.mobilelab.io/v1/bonprix/navigation ``` and
 	  requires the following API-Key
@@ -74,7 +69,6 @@ view and use a hierarchy navigation that opens if you touch on a menu button.
   If you touch inside a node a new navigation level must be "pushed onto" the
   navigation. The entries of the cells are the children of the selected
   node. The title of the current view is the label of the selected node.
-  Moreover the Drawer Indicator changes to a back button.
   
 - Back button Interaction: If the user presses the back button the current
   "navigation level" will be removed from the "stack".
@@ -82,40 +76,33 @@ view and use a hierarchy navigation that opens if you touch on a menu button.
 - Link Interaction:
   
   If you touch on a link the webview should load with the url of the selected link.
-
-- Teaser Image:
-  
-  The top nodes may have an image set. This image shall be displayed as Teaser image for the nodes and children.
   
 
 Please have a look at the following gif for a better understand of the
 functionality:
 
-<img src="https://github.com/aacml/Recruiting/blob/master/assets/android/task2/bonprixNavigation.gif" width="300" />
+<img src="https://github.com/aacml/Recruiting/blob/master/assets/android/task2/bonprixChallenge.gif" width="300" />
 
 ## Hint:
 
-- Feel free to use any frameworks for networking and JSON processing.
+- Feel free to use any libraries or frameworks that you would in a real application.
 
 - You do not need to style your app like the bonprix design. Focus on the interaction and functionality.
   
-- Consider adding the animation (see the existing application) if you have the
-  time.
+- Consider adding the animation (see the existing application) if you have the time.
 
 ## Requirements:
 
 - Consider test coverage: unit test and/or UI tests
-- Write a paragraph or two on how you approached the work and what you
-  considered during development
-- We like git. So feel free to send us the link to your git repository on
-  github, bitbucket, etc or send us the project as zipped archive
+- Write a paragraph or two on how you approached the work and what you considered during development
+- Please use Kotlin to write the app
+- We like git. So feel free to use commits to show the approach you took and to send us the link to your git repository on github, bitbucket, etc or send us the project as zipped archive
 
 ## Additional Information:
 
 We understand that you’ve probably got a full-time job and a personal life.
-Finishing the above test should definitely be doable in a couple of hours.
+Finishing the above challange should definitely be doable in a couple of hours.
 
 If you have any questions, email us and we can add it to this task.
 
 Good luck!
-
