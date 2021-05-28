@@ -82,8 +82,8 @@ Interaction should look like the current iOS Version of the myToys App available
 ## Requirements
 
 - Your code must be written in Swift 5.x
-- Minimum supported OS must be iOS 11
-- Use Xcode 11.x
+- Minimum supported OS must be iOS 12
+- Use Xcode 12.x
 - Write tests
 - It must compile and run in the iPhone Simulator
 - Write a paragraph or two on how you approached the work and what you considered during development
