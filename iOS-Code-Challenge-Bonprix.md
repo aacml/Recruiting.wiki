@@ -76,6 +76,7 @@ If you touch inside a node a new ViewController/SwiftUI view must be pushed on t
 
 
 Please have a look at the following gif for a better understand of the functionality:
+
 <img src="https://github.com/aacml/Recruiting/blob/master/assets/ios/task2/bonprixNavigation.gif" width="300" />
 
  Or download the [bonprix App](https://itunes.apple.com/de/app/bonprix/id1090412741?mt=8) from the German App store.
