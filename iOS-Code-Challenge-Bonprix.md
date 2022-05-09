@@ -6,7 +6,7 @@ Your task will be to create a small iOS Application that should open links in a 
 - Implement a TabBarController with a Tab for the "Shop" and a Tab for the "Assortment"
 - Each Tab should contain a NavigationController 
 - The "Shop" Tab should contain a WebView and load https://www.bonprix.de on Startup.
-- The "Assortment" Tab should contain a ViewController for displaying the Assortment entries.
+- The "Assortment" Tab should contain a ViewController or SwiftUI view for displaying the Assortment entries.
 - The Assortment entries must be fetched via an API Rest Call
 	- The API Endpoint for the navigation entries is ```https://codechallenge.mobilelab.io/v1/bonprix/navigation ``` and requires the following API-Key ```N8Nx0OwOvo1iuN2ZkFHZlyVKBVgoIcy4tUHMppO5``` as ```x-api-key``` request header field.
 	- You can preview the response in the terminal if you use curl with the header option to set the x-api-key ``` curl -H 'x-api-key:N8Nx0OwOvo1iuN2ZkFHZlyVKBVgoIcy4tUHMppO5' https://codechallenge.mobilelab.io/v1/bonprix/navigation ```
@@ -60,15 +60,15 @@ Your task will be to create a small iOS Application that should open links in a 
 ## Interaction
 
 - Node Interaction:
-If you touch inside a node a new ViewController must be pushed on the NavigationController. The entries of the cells are the children of the selected node. The title of the current ViewController is the label of the selected node. Moreover a back button will be displayed.
+If you touch inside a node a new ViewController/SwiftUI view must be pushed on the NavigationController. The entries of the cells are the children of the selected node. The title of the current ViewController/SwiftUI view is the label of the selected node. Moreover a back button will be displayed.
 
 - Back button Interaction: 
 
-  If the user presses the back button the current ViewController needs to be popped.
+  If the user presses the back button the current ViewController/SwiftUI view needs to be popped.
 
 - Link Interaction:
 
-  If you touch on a link a new ViewController must be pushed and the url of the selected link should be loaded inside of a WebView.
+  If you touch on a link a new ViewController/SwiftUI view must be pushed and the url of the selected link should be loaded inside of a WebView.
 
 - Teaser Images:
 
