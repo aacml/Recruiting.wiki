@@ -55,7 +55,6 @@ Your task will be to create a small iOS Application that consists of two importa
     }
 ]
 
-}
 ```
 
 Please have a look at the following gif for a better understand of the functionality:
