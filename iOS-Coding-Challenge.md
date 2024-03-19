@@ -82,6 +82,7 @@ Top-level menu nodes may have an image URL. If available, display this as a teas
  * Use *SwiftUI* as UI framework, do not use UIKit
  * Minimum OS target version: iOS 15
  * Testing: Include unit and/or UI tests
+ * Use a (local) Git repository for version control.
  * Submission:
       * Provide a written summary of your development process and decisions.
       * Share your project via a Git repository link or ZIP archive.
