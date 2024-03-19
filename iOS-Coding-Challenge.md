@@ -63,7 +63,7 @@ Build a simple iOS application that features:
 
 ### Visual Reference:
 
-Refer to this animation for a better understanding of the expected functionality (ignore the tab bar): 
+Refer to this animation for a better understanding of the expected functionality (ignore the tab bar or product specific theming): 
  
    <image src="https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/myToysNavigation.gif" width="300"/>
 
@@ -90,7 +90,7 @@ Top-level menu nodes may have an image URL. If available, display this as a teas
 
 **Hints:**
 
- * Focus on core functionality over elaborate styling.
+ * Focus on core functionality over elaborate styling. No need for custom colours or fonts. Use SF Symbols if you need icon art.
  * Implement basic error handling.
  * Minimize reliance on third-party libraries.
 
