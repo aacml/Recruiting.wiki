@@ -65,7 +65,7 @@ Build a simple iOS application that features:
 
 Refer to this animation for a better understanding of the expected functionality (ignore the tab bar): 
  
-  <image src="https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/myToysNavigation.gif" width="300"/>
+   <image src="https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/myToysNavigation.gif" width="300"/>
 
 ### Data Handling:
 
@@ -77,13 +77,13 @@ Top-level menu nodes may have an image URL. If available, display this as a teas
 
 ## Requirements
 
- * Xcode: 15.x
- * Swift: 5.x
- * Use *SwiftUI*
- * iOS Version: 15 (minimum)
- * Testing: Include unit and/or UI tests for code coverage
+ * Xcode 15.x
+ * Swift 5.x
+ * Use *SwiftUI* as UI framework, do not use UIKit
+ * Minimum OS target version: iOS 15
+ * Testing: Include unit and/or UI tests
  * Submission:
-      * Provide a summary of your development process and decisions.
+      * Provide a written summary of your development process and decisions.
       * Share your project via a Git repository link or ZIP archive.
 
 ## Additional Information
