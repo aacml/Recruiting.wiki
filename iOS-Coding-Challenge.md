@@ -65,7 +65,7 @@ Build a simple iOS application that features:
 
 Refer to this animation for a better understanding of the expected functionality (ignore the tab bar): 
  
-  <image href="https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/myToysNavigation.gif" width="300"/>
+  <image src="https://github.com/aacml/Recruiting/blob/master/assets/ios/task1/myToysNavigation.gif" width="300"/>
 
 ### Data Handling:
 
