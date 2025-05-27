@@ -1,6 +1,6 @@
 We have created a small technical challenge for you to showcase how you work.
 
-You are building a Kotlin Multiplatform library for Bonprix's digital wardrobe app. The library should fetch a list of wardrobe items from a JSON-based API and provide a Kotlin API for a hypothetical Android and iOS application. This API should include the functionality to fetch and filter by color and category.
+You are building a Kotlin Multiplatform library for Bonprix's digital wardrobe app. The library should fetch a list of wardrobe items from a JSON-based API and provide a Kotlin API for a hypothetical Android and iOS application. Your library should include the functionality to fetch and filter by color and category.
 
 This challenge is designed to showcase your Kotlin expertise, your understanding of KMP, and your ability to structure code and use the Kotlin ecosystem effectively.
 
