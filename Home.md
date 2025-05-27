@@ -8,3 +8,4 @@ Welcome to the coding challenges!
 ## Bonprix Coding Challenge
 * [For Android go to here](https://github.com/aacml/Recruiting/wiki/Android-Code-Challenge-Bonprix)
 * [For iOS go to here](https://github.com/aacml/Recruiting/wiki/iOS-Code-Challenge-Bonprix)
+* [For Kotlin go to here](https://github.com/aacml/Recruiting/wiki/Kotlin-Developer-Bonprix)
