@@ -13,6 +13,48 @@ You'll build a Kotlin Multiplatform library that:
 - Figure out a way to test the library without it being integrated into the applications
     - e.g., printing the output or using a small Compose Multiplatform app
 
+## API Endpoint
+The API endpoint for the wardrobe items is `https://assets.preprod.bonprix-com.acns.bonprix.net/codingchallenge/wardrobe.json`.
+
+It returns a JSON array with the following structure:
+```
+[
+    {
+        "id": 1,
+        "name": "Cotton T-Shirt",
+        "category": "Top",
+        "color": "White",
+        "material": "Cotton",
+        "compatibleWith": [
+            "Jeans",
+            "Shorts",
+            "Skirt"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Denim Jacket",
+        "category": "Jacket",
+        "color": "Blue",
+        "material": "Denim",
+        "compatibleWith": [
+            "Top",
+            "Dress"
+        ]
+    }
+]
+```
+
+## Discussion Topics
+We also want to discuss in the next interview some of these topics to get a better understanding of your problem-solving approach and to give you better feedback:
+
+* Code architecture decisions
+* How the API calls are handled and how data models are structured
+* Code testability and maintainability
+* How to make the codebase scalable for real-world use
+* How would you handle errors in the library?
+
+
 ## Additional Information
 We like git. So feel free to use commits to show the approach you took and to send us the link to your git repository on GitHub, Bitbucket, etc. or send us the project as a zipped archive.
 
