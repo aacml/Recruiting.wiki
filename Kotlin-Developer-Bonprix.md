@@ -14,7 +14,7 @@ You'll build a Kotlin Multiplatform library that:
     - e.g., printing the output or using a small Compose Multiplatform app
 
 ## API Endpoint
-The API endpoint for the wardrobe items is `https://assets.preprod.bonprix-com.acns.bonprix.net/codingchallenge/wardrobe.json`.
+The API endpoint for the wardrobe items is `https://assets.www.bonprix.com/codingchallenge/wardrobe.json`.
 
 It returns a JSON array with the following structure:
 ```
